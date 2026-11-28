@@ -1,52 +1,22 @@
-# **Project 6 – Sentiment Analysis (Natural Language Processing)**
----
+# NLP Sentiment Analysis
 
-## **📌 Project Overview**
+Academic natural language processing exercise using TextBlob to analyze five example English sentences and customer reviews.
 
-This project applies **Natural Language Processing (NLP)** techniques to perform sentiment analysis on a set of customer reviews.  
-Using the `TextBlob` Python library, the script classifies each review as **Positive**, **Negative**, or **Neutral**, while providing detailed polarity and subjectivity scores.
+## Method
+TextBlob produces polarity and subjectivity scores. Positive polarity is labeled Positive, negative polarity Negative, and zero Neutral. The script prints each sentence and its scores.
 
----
-
-## **⚙️ Technologies Used**
-
-- **Python 3.9**  
-- **TextBlob** (for sentiment analysis)  
-- **NLTK corpora** (downloaded via TextBlob)
-
----
-
-## **🚀 What It Does**
-
-✅ Processes a list of example customer reviews  
-✅ Analyzes the **sentiment polarity** (-1 = negative, 0 = neutral, 1 = positive)  
-✅ Measures **subjectivity** (0 = objective, 1 = subjective)  
-✅ Prints results in a clean, structured console output
-
----
-
-## **📂 Project Files**
-
-- `sentiment_analysis.py` → Main Python script  
-- `README.md` → Project documentation  
-- `.gitignore` → Ignore unnecessary system and environment files
-
----
-
-## **🔧 How to Run**
-
-1️⃣ Install dependencies:
+## Reproduce
 ```bash
-pip install textblob
-python -m textblob.download_corpora
+python -m venv .venv
+# Activate the environment for your operating system.
+python -m pip install textblob
+python sentiment_analysis.py
+```
 
-   ```
+## Business relevance
+Sentiment analysis can support exploratory customer feedback triage. The example is a small demonstration, not a validated customer analytics system.
 
-2. Run the script:
-   ```
-   python sentiment_analysis.py
-   ```
-🔗 Author
-Made with 💻 by Ferran Calvo Eman
-GitHub Profile
+## Limitations and next steps
+There is no labeled test set or measured classification accuracy. Lexicon-based sentiment can miss sarcasm, context and domain-specific language. Subjectivity is not a measure of factual truth. Future work could evaluate a labeled dataset using macro-F1 and compare against a supervised baseline.
 
+Part of the AI academic portfolio. Original implementation preserved.
